@@ -1,0 +1,97 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796761505195,512,Open Website,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,288045,4724,1,1,null,0,111,134
+1796761505196,512,https://blazedemo.com/,200,OK,Thread Group 1-1,text,true,,288045,4724,1,1,https://blazedemo.com/,296,0,134
+1796761505196,297,https://blazedemo.com/-0,200,OK,Thread Group 1-1,text,true,,4761,764,1,1,https://blazedemo.com/,296,0,134
+1796761505495,108,https://blazedemo.com/-1,200,OK,Thread Group 1-1,text,true,,83969,806,1,1,http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js,58,0,33
+1796761505496,70,https://blazedemo.com/-2,200,OK,Thread Group 1-1,text,true,,28985,787,1,1,https://blazedemo.com/assets/bootstrap.min.js,49,0,0
+1796761505496,154,https://blazedemo.com/-3,200,OK,Thread Group 1-1,text,true,,39488,789,1,1,https://blazedemo.com/assets/bootstrap-table.js,126,0,52
+1796761505496,212,https://blazedemo.com/-4,200,OK,Thread Group 1-1,text,true,,126771,788,1,1,https://blazedemo.com/assets/bootstrap.min.css,148,0,75
+1796761505496,120,https://blazedemo.com/-5,200,OK,Thread Group 1-1,text,true,,4071,790,1,1,https://blazedemo.com/assets/bootstrap-table.css,119,0,49
+1796761505819,267,Choose Cities,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,8329,5479,1,1,null,0,1543,0
+1796761507361,267,https://blazedemo.com/reserve.php,200,OK,Thread Group 1-1,text,true,,8329,5479,1,1,https://blazedemo.com/reserve.php,192,0,0
+1796761507361,194,https://blazedemo.com/reserve.php-0,200,OK,Thread Group 1-1,text,true,,7361,876,1,1,https://blazedemo.com/reserve.php,192,0,0
+1796761507558,17,https://blazedemo.com/reserve.php-1,304,Not Modified,Thread Group 1-1,,true,,256,905,1,1,http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js,0,0,0
+1796761507558,70,https://blazedemo.com/reserve.php-2,304,Not Modified,Thread Group 1-1,,true,,180,923,1,1,https://blazedemo.com/assets/bootstrap.min.js,0,0,0
+1796761507558,57,https://blazedemo.com/reserve.php-3,304,Not Modified,Thread Group 1-1,,true,,176,925,1,1,https://blazedemo.com/assets/bootstrap-table.js,0,0,0
+1796761507559,56,https://blazedemo.com/reserve.php-4,304,Not Modified,Thread Group 1-1,,true,,177,925,1,1,https://blazedemo.com/assets/bootstrap.min.css,0,0,0
+1796761507559,65,https://blazedemo.com/reserve.php-5,304,Not Modified,Thread Group 1-1,,true,,179,925,1,1,https://blazedemo.com/assets/bootstrap-table.css,0,0,0
+1796761507630,234,Choose Specific flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,7683,5528,1,1,null,0,3229,0
+1796761510859,234,https://blazedemo.com/purchase.php,200,OK,Thread Group 1-1,text,true,,7683,5528,1,1,https://blazedemo.com/purchase.php,159,0,0
+1796761510859,161,https://blazedemo.com/purchase.php-0,200,OK,Thread Group 1-1,text,true,,6719,925,1,1,https://blazedemo.com/purchase.php,159,0,0
+1796761511021,19,https://blazedemo.com/purchase.php-1,304,Not Modified,Thread Group 1-1,,true,,256,905,1,1,http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js,0,0,0
+1796761511021,64,https://blazedemo.com/purchase.php-2,304,Not Modified,Thread Group 1-1,,true,,176,923,1,1,https://blazedemo.com/assets/bootstrap.min.js,0,0,0
+1796761511021,65,https://blazedemo.com/purchase.php-3,304,Not Modified,Thread Group 1-1,,true,,176,925,1,1,https://blazedemo.com/assets/bootstrap-table.js,0,0,0
+1796761511021,72,https://blazedemo.com/purchase.php-4,304,Not Modified,Thread Group 1-1,,true,,177,925,1,1,https://blazedemo.com/assets/bootstrap.min.css,0,0,0
+1796761511021,72,https://blazedemo.com/purchase.php-5,304,Not Modified,Thread Group 1-1,,true,,179,925,1,1,https://blazedemo.com/assets/bootstrap-table.css,0,0,0
+1796761511094,215,Make Payment,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,6744,5632,1,1,null,0,2924,0
+1796761514017,215,https://blazedemo.com/confirmation.php,200,OK,Thread Group 1-1,text,true,,6744,5632,1,1,https://blazedemo.com/confirmation.php,150,0,0
+1796761514017,151,https://blazedemo.com/confirmation.php-0,200,OK,Thread Group 1-1,text,true,,5780,1029,1,1,https://blazedemo.com/confirmation.php,150,0,0
+1796761514169,19,https://blazedemo.com/confirmation.php-1,304,Not Modified,Thread Group 1-1,,true,,256,905,1,1,http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js,0,0,0
+1796761514169,63,https://blazedemo.com/confirmation.php-2,304,Not Modified,Thread Group 1-1,,true,,176,923,1,1,https://blazedemo.com/assets/bootstrap.min.js,0,0,0
+1796761514169,63,https://blazedemo.com/confirmation.php-3,304,Not Modified,Thread Group 1-1,,true,,180,925,1,1,https://blazedemo.com/assets/bootstrap-table.js,0,0,0
+1796761514169,63,https://blazedemo.com/confirmation.php-4,304,Not Modified,Thread Group 1-1,,true,,177,925,1,1,https://blazedemo.com/assets/bootstrap.min.css,0,0,0
+1796761514170,62,https://blazedemo.com/confirmation.php-5,304,Not Modified,Thread Group 1-1,,true,,175,925,1,1,https://blazedemo.com/assets/bootstrap-table.css,0,0,0
+1796761514233,3079,Open Website,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,288046,4724,1,1,null,0,1,0
+1796761514233,3079,https://blazedemo.com/,200,OK,Thread Group 1-1,text,true,,288046,4724,1,1,https://blazedemo.com/,310,0,0
+1796761514233,312,https://blazedemo.com/-0,200,OK,Thread Group 1-1,text,true,,4757,764,1,1,https://blazedemo.com/,310,0,0
+1796761514546,1200,https://blazedemo.com/-1,200,OK,Thread Group 1-1,text,true,,83978,806,1,1,http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js,1185,0,0
+1796761514546,302,https://blazedemo.com/-2,200,OK,Thread Group 1-1,text,true,,28981,787,1,1,https://blazedemo.com/assets/bootstrap.min.js,293,0,0
+1796761514546,2766,https://blazedemo.com/-3,200,OK,Thread Group 1-1,text,true,,39492,789,1,1,https://blazedemo.com/assets/bootstrap-table.js,2762,0,0
+1796761514546,2500,https://blazedemo.com/-4,200,OK,Thread Group 1-1,text,true,,126767,788,1,1,https://blazedemo.com/assets/bootstrap.min.css,2460,0,0
+1796761514546,1228,https://blazedemo.com/-5,200,OK,Thread Group 1-1,text,true,,4071,790,1,1,https://blazedemo.com/assets/bootstrap-table.css,1225,0,0
+1796761517314,248,Choose Cities,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,8330,5479,1,1,null,0,1695,0
+1796761519009,248,https://blazedemo.com/reserve.php,200,OK,Thread Group 1-1,text,true,,8330,5479,1,1,https://blazedemo.com/reserve.php,172,0,0
+1796761519009,172,https://blazedemo.com/reserve.php-0,200,OK,Thread Group 1-1,text,true,,7361,876,1,1,https://blazedemo.com/reserve.php,172,0,0
+1796761519183,21,https://blazedemo.com/reserve.php-1,304,Not Modified,Thread Group 1-1,,true,,257,905,1,1,http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js,0,0,0
+1796761519183,74,https://blazedemo.com/reserve.php-2,304,Not Modified,Thread Group 1-1,,true,,180,923,1,1,https://blazedemo.com/assets/bootstrap.min.js,0,0,0
+1796761519183,57,https://blazedemo.com/reserve.php-3,304,Not Modified,Thread Group 1-1,,true,,176,925,1,1,https://blazedemo.com/assets/bootstrap-table.js,0,0,0
+1796761519183,66,https://blazedemo.com/reserve.php-4,304,Not Modified,Thread Group 1-1,,true,,181,925,1,1,https://blazedemo.com/assets/bootstrap.min.css,0,0,0
+1796761519183,58,https://blazedemo.com/reserve.php-5,304,Not Modified,Thread Group 1-1,,true,,175,925,1,1,https://blazedemo.com/assets/bootstrap-table.css,0,0,0
+1796761519258,313,Choose Specific flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,7680,5528,1,1,null,0,1716,0
+1796761520974,313,https://blazedemo.com/purchase.php,200,OK,Thread Group 1-1,text,true,,7680,5528,1,1,https://blazedemo.com/purchase.php,249,0,0
+1796761520974,250,https://blazedemo.com/purchase.php-0,200,OK,Thread Group 1-1,text,true,,6719,925,1,1,https://blazedemo.com/purchase.php,249,0,0
+1796761521224,17,https://blazedemo.com/purchase.php-1,304,Not Modified,Thread Group 1-1,,true,,257,905,1,1,http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js,0,0,0
+1796761521224,63,https://blazedemo.com/purchase.php-2,304,Not Modified,Thread Group 1-1,,true,,176,923,1,1,https://blazedemo.com/assets/bootstrap.min.js,0,0,0
+1796761521224,55,https://blazedemo.com/purchase.php-3,304,Not Modified,Thread Group 1-1,,true,,176,925,1,1,https://blazedemo.com/assets/bootstrap-table.js,0,0,0
+1796761521224,54,https://blazedemo.com/purchase.php-4,304,Not Modified,Thread Group 1-1,,true,,177,925,1,1,https://blazedemo.com/assets/bootstrap.min.css,0,0,0
+1796761521224,50,https://blazedemo.com/purchase.php-5,304,Not Modified,Thread Group 1-1,,true,,175,925,1,1,https://blazedemo.com/assets/bootstrap-table.css,0,0,0
+1796761521287,223,Make Payment,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,6749,5632,1,1,null,0,2113,0
+1796761523400,223,https://blazedemo.com/confirmation.php,200,OK,Thread Group 1-1,text,true,,6749,5632,1,1,https://blazedemo.com/confirmation.php,159,0,0
+1796761523400,161,https://blazedemo.com/confirmation.php-0,200,OK,Thread Group 1-1,text,true,,5780,1029,1,1,https://blazedemo.com/confirmation.php,159,0,0
+1796761523563,20,https://blazedemo.com/confirmation.php-1,304,Not Modified,Thread Group 1-1,,true,,257,905,1,1,http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js,0,0,0
+1796761523563,58,https://blazedemo.com/confirmation.php-2,304,Not Modified,Thread Group 1-1,,true,,180,923,1,1,https://blazedemo.com/assets/bootstrap.min.js,0,0,0
+1796761523563,53,https://blazedemo.com/confirmation.php-3,304,Not Modified,Thread Group 1-1,,true,,180,925,1,1,https://blazedemo.com/assets/bootstrap-table.js,0,0,0
+1796761523563,54,https://blazedemo.com/confirmation.php-4,304,Not Modified,Thread Group 1-1,,true,,177,925,1,1,https://blazedemo.com/assets/bootstrap.min.css,0,0,0
+1796761523564,59,https://blazedemo.com/confirmation.php-5,304,Not Modified,Thread Group 1-1,,true,,175,925,1,1,https://blazedemo.com/assets/bootstrap-table.css,0,0,0
+1796761523624,222,Open Website,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,288038,4724,1,1,null,0,1,0
+1796761523624,222,https://blazedemo.com/,200,OK,Thread Group 1-1,text,true,,288038,4724,1,1,https://blazedemo.com/,125,0,0
+1796761523624,128,https://blazedemo.com/-0,200,OK,Thread Group 1-1,text,true,,4757,764,1,1,https://blazedemo.com/,125,0,0
+1796761523753,34,https://blazedemo.com/-1,200,OK,Thread Group 1-1,text,true,,83978,806,1,1,http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js,24,0,0
+1796761523753,78,https://blazedemo.com/-2,200,OK,Thread Group 1-1,text,true,,28981,787,1,1,https://blazedemo.com/assets/bootstrap.min.js,61,0,0
+1796761523753,72,https://blazedemo.com/-3,200,OK,Thread Group 1-1,text,true,,39488,789,1,1,https://blazedemo.com/assets/bootstrap-table.js,61,0,0
+1796761523753,93,https://blazedemo.com/-4,200,OK,Thread Group 1-1,text,true,,126767,788,1,1,https://blazedemo.com/assets/bootstrap.min.css,60,0,0
+1796761523753,61,https://blazedemo.com/-5,200,OK,Thread Group 1-1,text,true,,4067,790,1,1,https://blazedemo.com/assets/bootstrap-table.css,61,0,0
+1796761523847,244,Choose Cities,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,8322,5479,1,1,null,0,2747,0
+1796761526593,244,https://blazedemo.com/reserve.php,200,OK,Thread Group 1-1,text,true,,8322,5479,1,1,https://blazedemo.com/reserve.php,167,0,0
+1796761526593,168,https://blazedemo.com/reserve.php-0,200,OK,Thread Group 1-1,text,true,,7357,876,1,1,https://blazedemo.com/reserve.php,167,0,0
+1796761526762,18,https://blazedemo.com/reserve.php-1,304,Not Modified,Thread Group 1-1,,true,,257,905,1,1,http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js,0,0,0
+1796761526762,55,https://blazedemo.com/reserve.php-2,304,Not Modified,Thread Group 1-1,,true,,176,923,1,1,https://blazedemo.com/assets/bootstrap.min.js,0,0,0
+1796761526762,70,https://blazedemo.com/reserve.php-3,304,Not Modified,Thread Group 1-1,,true,,176,925,1,1,https://blazedemo.com/assets/bootstrap-table.js,0,0,0
+1796761526762,75,https://blazedemo.com/reserve.php-4,304,Not Modified,Thread Group 1-1,,true,,177,925,1,1,https://blazedemo.com/assets/bootstrap.min.css,0,0,0
+1796761526762,70,https://blazedemo.com/reserve.php-5,304,Not Modified,Thread Group 1-1,,true,,179,925,1,1,https://blazedemo.com/assets/bootstrap-table.css,0,0,0
+1796761526838,233,Choose Specific flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,7684,5528,1,1,null,0,1401,0
+1796761528239,233,https://blazedemo.com/purchase.php,200,OK,Thread Group 1-1,text,true,,7684,5528,1,1,https://blazedemo.com/purchase.php,157,0,0
+1796761528239,157,https://blazedemo.com/purchase.php-0,200,OK,Thread Group 1-1,text,true,,6715,925,1,1,https://blazedemo.com/purchase.php,157,0,0
+1796761528397,19,https://blazedemo.com/purchase.php-1,304,Not Modified,Thread Group 1-1,,true,,257,905,1,1,http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js,0,0,0
+1796761528397,55,https://blazedemo.com/purchase.php-2,304,Not Modified,Thread Group 1-1,,true,,180,923,1,1,https://blazedemo.com/assets/bootstrap.min.js,0,0,0
+1796761528397,63,https://blazedemo.com/purchase.php-3,304,Not Modified,Thread Group 1-1,,true,,180,925,1,1,https://blazedemo.com/assets/bootstrap-table.js,0,0,0
+1796761528397,55,https://blazedemo.com/purchase.php-4,304,Not Modified,Thread Group 1-1,,true,,177,925,1,1,https://blazedemo.com/assets/bootstrap.min.css,0,0,0
+1796761528397,75,https://blazedemo.com/purchase.php-5,304,Not Modified,Thread Group 1-1,,true,,175,925,1,1,https://blazedemo.com/assets/bootstrap-table.css,0,0,0
+1796761528472,267,Make Payment,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,6749,5632,1,1,null,0,4649,0
+1796761533120,267,https://blazedemo.com/confirmation.php,200,OK,Thread Group 1-1,text,true,,6749,5632,1,1,https://blazedemo.com/confirmation.php,190,0,0
+1796761533120,191,https://blazedemo.com/confirmation.php-0,200,OK,Thread Group 1-1,text,true,,5780,1029,1,1,https://blazedemo.com/confirmation.php,190,0,0
+1796761533313,29,https://blazedemo.com/confirmation.php-1,304,Not Modified,Thread Group 1-1,,true,,257,905,1,1,http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js,0,0,0
+1796761533313,74,https://blazedemo.com/confirmation.php-2,304,Not Modified,Thread Group 1-1,,true,,180,923,1,1,https://blazedemo.com/assets/bootstrap.min.js,0,0,0
+1796761533313,63,https://blazedemo.com/confirmation.php-3,304,Not Modified,Thread Group 1-1,,true,,176,925,1,1,https://blazedemo.com/assets/bootstrap-table.js,0,0,0
+1796761533313,74,https://blazedemo.com/confirmation.php-4,304,Not Modified,Thread Group 1-1,,true,,177,925,1,1,https://blazedemo.com/assets/bootstrap.min.css,0,0,0
+1796761533313,74,https://blazedemo.com/confirmation.php-5,304,Not Modified,Thread Group 1-1,,true,,179,925,1,1,https://blazedemo.com/assets/bootstrap-table.css,0,0,0
